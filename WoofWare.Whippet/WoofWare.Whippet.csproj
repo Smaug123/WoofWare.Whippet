@@ -30,7 +30,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\WoofWare.Whippet.App\WoofWare.Whippet.App.fsproj" PrivateAssets="all" />
+      <ProjectReference Include="..\WoofWare.Whippet.App\WoofWare.Whippet.App.fsproj" PrivateAssets="all" ReferenceOutputAssembly="false" SkipGetTargetFrameworkProperties="true" />
     </ItemGroup>
 
   <PropertyGroup>
@@ -39,7 +39,7 @@
 
   <Target Name="PackAfterWhippetBuild" AfterTargets="Build">
     <ItemGroup>
-      <None Include="../WoofWare.Whippet.App/bin/$(Configuration)/$(TargetFramework)/*" Pack="true" PackagePath="tools/$(TargetFramework)/any/" />
+      <None Include="../WoofWare.Whippet.App/bin/$(Configuration)/net11.0/*" Pack="true" PackagePath="tools/net11.0/any/" />
     </ItemGroup>
   </Target>
 </Project>
