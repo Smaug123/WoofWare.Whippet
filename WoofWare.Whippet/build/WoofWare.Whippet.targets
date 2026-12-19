@@ -9,7 +9,7 @@
 
   <!-- Properties to control the executable path -->
   <PropertyGroup>
-    <SourceGeneratorExe>$(MSBuildThisFileDirectory)../tools/net8.0/any/WoofWare.Whippet.App.dll</SourceGeneratorExe>
+    <SourceGeneratorExe>$(MSBuildThisFileDirectory)../tools/net11.0/any/WoofWare.Whippet.App.dll</SourceGeneratorExe>
   </PropertyGroup>
 
   <Target Name="GetWhippetPlugins"
