@@ -21,6 +21,11 @@
   },
   {
     "pname": "FSharp.Core",
+    "version": "11.0.101",
+    "hash": "sha256-bBQ8ak4ATjILoU68RhtWjGDa6w/No+uNjlz6FCdrmqE="
+  },
+  {
+    "pname": "FSharp.Core",
     "version": "4.3.4",
     "hash": "sha256-styyo+6mJy+yxE0NZG/b1hxkAjPOnJfMgd9zWzCJ5uk="
   },
@@ -46,23 +51,23 @@
   },
   {
     "pname": "Microsoft.AspNetCore.App.Ref",
-    "version": "8.0.28",
-    "hash": "sha256-86ryT5EbF3Cvg1T6d/1/Z3oHIvwSHaxgsgGXBDtM1XY="
+    "version": "8.0.34",
+    "hash": "sha256-LerdI08aAO0aqhbFChC5ZITYb1JLHBUAFf8bhrMQ+WU="
   },
   {
     "pname": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
-    "version": "8.0.28",
-    "hash": "sha256-kvRBvOP47PBJBhMzatJWysAhJMo9xeYal4te0puIU4w="
+    "version": "8.0.34",
+    "hash": "sha256-QBZ4wfAculCNgsd9Mw9bBjY5NdcdF56Xeb88hn0E8yE="
   },
   {
     "pname": "Microsoft.AspNetCore.App.Runtime.linux-x64",
-    "version": "8.0.28",
-    "hash": "sha256-p5XUdPOgS7tWC0XUliuBP/nTITiaJnz4jwYEgTBTaAY="
+    "version": "8.0.34",
+    "hash": "sha256-5MzifgFKNj2VT4qcBN4x3UlOH4guwoYkELhEWCyI/7Q="
   },
   {
     "pname": "Microsoft.AspNetCore.App.Runtime.osx-arm64",
-    "version": "8.0.28",
-    "hash": "sha256-CNCGpqcKYECmnY6kbN/Sm/mL9r6v4L+Q5Nc20NnKhtU="
+    "version": "8.0.34",
+    "hash": "sha256-t+TuurlR8jM0RcY1t0B2nCT9B42w+ieqqwIw4fGBz+Y="
   },
   {
     "pname": "Microsoft.AspNetCore.App.Runtime.osx-x64",
@@ -96,18 +101,18 @@
   },
   {
     "pname": "Microsoft.NETCore.App.Host.linux-arm64",
-    "version": "8.0.28",
-    "hash": "sha256-wrdtnAgbFt176jjtFjbnARm6lZ3FgQX9ng/sq+cAPiQ="
+    "version": "8.0.34",
+    "hash": "sha256-1k664wgESehh6+/NwNIqyoUAw64DgUFk6WmROjUch90="
   },
   {
     "pname": "Microsoft.NETCore.App.Host.linux-x64",
-    "version": "8.0.28",
-    "hash": "sha256-/DR2FE8ZtUuj7qIai+MFO7NxIOD5/p6zzAAI/+NJ2gE="
+    "version": "8.0.34",
+    "hash": "sha256-xLsOVcAyXSYr0TupqPE2CX4NvKqsr68u/hIFgyp1mtg="
   },
   {
     "pname": "Microsoft.NETCore.App.Host.osx-arm64",
-    "version": "8.0.28",
-    "hash": "sha256-6oRdfbqNjboVK6vZPTUz4ratLGFbc5xpYFkjo+lWGAQ="
+    "version": "8.0.34",
+    "hash": "sha256-u8bKcmDrEhc3fRcDE9Un2DHkSTxGwhSbi/+3mOKo7og="
   },
   {
     "pname": "Microsoft.NETCore.App.Host.osx-x64",
@@ -116,23 +121,23 @@
   },
   {
     "pname": "Microsoft.NETCore.App.Ref",
-    "version": "8.0.28",
-    "hash": "sha256-kQ6vnBAY9AWkK36uSR0yf9/gmoIYyWJ6kZ1r9HbFHgU="
+    "version": "8.0.34",
+    "hash": "sha256-rMt98koXan8EieyqoAC9jHDVNUAdbRryJiEnkodex0o="
   },
   {
     "pname": "Microsoft.NETCore.App.Runtime.linux-arm64",
-    "version": "8.0.28",
-    "hash": "sha256-uVdtg+uOiN+FcNYWq/aM71HZEpPILMaxr1uAlkdV/Bs="
+    "version": "8.0.34",
+    "hash": "sha256-2N6JfYPzQDdf0oyK0kIFYuPQoAhnJ/SP2vwGznpEdW0="
   },
   {
     "pname": "Microsoft.NETCore.App.Runtime.linux-x64",
-    "version": "8.0.28",
-    "hash": "sha256-vcP7oBfw0rh5jIcVHxHDREwX6orDKkVni9D0nf3qFSw="
+    "version": "8.0.34",
+    "hash": "sha256-gYJBR8EQja3E+Eiil8SVEZxRQqtxQ/Q2ro7Y4AkiJ9U="
   },
   {
     "pname": "Microsoft.NETCore.App.Runtime.osx-arm64",
-    "version": "8.0.28",
-    "hash": "sha256-9bso00NaMxP/mSEagxu7yMfXQ/DfvedaEOuknmQMrSo="
+    "version": "8.0.34",
+    "hash": "sha256-moC89usATiFX3VecNwGPOC39GAhhHuk4duWgzImvJ/c="
   },
   {
     "pname": "Microsoft.NETCore.App.Runtime.osx-x64",
