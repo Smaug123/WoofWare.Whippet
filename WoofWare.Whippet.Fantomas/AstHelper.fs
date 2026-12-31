@@ -252,6 +252,15 @@ module AstHelper =
 
     let rec private convertSigParam (ty : SynType) : ParameterInfo * bool =
         match ty with
+        // Keep these parentheses: without them, `(int * string) * bool` would be a tuple of three.
+        | SynType.Paren ((SynType.Tuple _ | SynType.Fun _), _) ->
+            {
+                Attributes = []
+                IsOptional = false
+                Id = None
+                Type = ty
+            },
+            true
         | SynType.Paren (inner, _) ->
             let result, _ = convertSigParam inner
             result, true
@@ -281,7 +290,14 @@ module AstHelper =
                 Type = SynType.var typar
             },
             false
-        | _ -> failwithf "expected SignatureParameter, got: %+A" ty
+        | ty ->
+            {
+                Attributes = []
+                IsOptional = false
+                Id = None
+                Type = ty
+            },
+            false
 
     let rec private extractTupledTypes (tupleType : SynTupleTypeSegment list) : TupledArg =
         match tupleType with
